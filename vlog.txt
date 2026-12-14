@@ -1,0 +1,400 @@
+13:57:28 #280784 run 49075284678.1: worker failed before a decision, retained for retry
+13:57:28 #280811 run 49075491230.1: 143s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintrefapi=96 lintremote=99 lintprep=100 indexed=100 lint=109 orderstart=109 orderclear=109 premerge=110 end=143exit 1 
+    slot clean: 45 files, 29 MB, 0 leftover lock/tmp
+    git merge (1): the pull request's head moved (refs/pull/280811/head: unread, checked c4a3f321cc9470c82ab004a6298a11372e9f44c9)
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintrefapi=96 lintremote=99 lintprep=100 indexed=100 lint=109 orderstart=109 orderclear=109 premerge=110 end=143
+13:57:28 #280811 run 49075491230.1: worker failed before a decision, retained for retry
+13:57:33 #280834 run 49075435456.1: 93s  Tphases=pr=0 prquery=0 headfetchfail=32 refs=92 decide=93 blobapi=93 end=93exit 1 
+    slot clean: 0 files, 14 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_Mpugrc:8s)
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=0 headfetchfail=32 refs=92 decide=93 blobapi=93 end=93
+13:57:33 #280834 run 49075435456.1: worker failed before a decision, retained for retry
+13:57:33 #280840 run 49075415903.1: 93s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=93exit 1 
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=93
+13:57:33 #280840 run 49075415903.1: worker failed before a decision, retained for retry
+13:57:33 #280839 run 49075441422.1: 93s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=93exit 1 
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=93
+13:57:33 #280839 run 49075441422.1: worker failed before a decision, retained for retry
+13:57:33 #280838 run 49075301448.1: 93s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=93exit 1 
+    slot clean: 0 files, 20 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_c5oFPp:8s)
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=93
+13:57:33 #280838 run 49075301448.1: worker failed before a decision, retained for retry
+13:57:34 #280837 run 49075801770.1: 94s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=94exit 1 
+    slot clean: 27 files, 165 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_tUPfmg:460s)
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=94
+13:57:34 #280837 run 49075801770.1: worker failed before a decision, retained for retry
+13:57:48 #280700 run 49074364894.1: 198s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=64 decide=64 bloblocal=64 lintrefapi=68 lintremote=134 lintprep=135 indexed=135 lint=137 earlyonmain=137 premerge=137 end=198exit 0 already on main
+13:57:50 queue: 64 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+13:57:50 #84705 run b84705-54bf2c4fba83-r1797256281.3: held: statement mo-324503 is flagged (content/open_review.json on main), no verdict yet
+13:57:51 #109927 run b109927-42d743bbea98-r1797254730.3: held (tools/merger_hold.txt), review slot left available
+13:57:51 #120043 run b120043-84fff5ac8c9e-r1797245972.3: held (tools/merger_hold.txt), review slot left available
+13:57:51 #120866 run b120866-64062433239e-r1797247298.3: held (tools/merger_hold.txt), review slot left available
+13:57:51 #120889 run b120889-d2c5d0dea765-r1797255525.3: held (tools/merger_hold.txt), review slot left available
+13:57:51 #147433 run b147433-e7ec2fef3cb2-r1797256210.3: held: statement mo-193485 is flagged (content/open_review.json on main), no verdict yet
+13:57:53 #149225 run b149225-15a388554075-r1797256280.3: held: statement mo-219488 is flagged (content/open_review.json on main), no verdict yet
+13:57:53 #156274 run b156274-ed543b48287a-r1797246929.3: held (tools/merger_hold.txt), review slot left available
+13:57:55 #157083 run b157083-587b8071cb0f-r1797256226.3: held: statement mo-437752 is flagged (content/open_review.json on main), no verdict yet
+13:57:56 #157510 run b157510-989f653d3083-r1797256498.3: held: statement mo-356257 is flagged (content/open_review.json on main), no verdict yet
+13:57:57 #158168 run b158168-e1c7b73781e0-r1797256524.3: held: statement mo-102644 is flagged (content/open_review.json on main), no verdict yet
+13:57:58 #158394 run b158394-5ebe261a36c8-r1797256419.3: held: statement mo-126161 is flagged (content/open_review.json on main), no verdict yet
+13:58:00 #158677 run b158677-2c7f6dc00442-r1797256506.3: held: statement arxiv-2609.02346 is flagged (content/open_review.json on main), no verdict yet
+13:58:22 #280803 run 49077587533.1: 241s  Tphases=pr=0 prquery=1 headfetchfail=36 refs=68 decide=68 bloblocal=68 lintrefapi=71 lintremote=206 lintprep=207 indexed=207 lint=208 orderstart=208 orderclear=208 premerge=208 end=241exit 1 
+    slot clean: 3 files, 24 MB, 0 leftover lock/tmp
+    git merge (1): the pull request's head moved (refs/pull/280803/head: unread, checked 073b6d3a0ab275bce035047e059320687478ee30)
+    Tphases=pr=0 prquery=1 headfetchfail=36 refs=68 decide=68 bloblocal=68 lintrefapi=71 lintremote=206 lintprep=207 indexed=207 lint=208 orderstart=208 orderclear=208 premerge=208 end=241
+13:58:22 #280803 run 49077587533.1: worker failed before a decision, retained for retry
+13:58:27 #280769 run 49074782966.1: 354s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 blobready=93 lintrefapi=97 lintremote=322 lintprep=323 indexed=323 lint=325 earlyonmain=325 premerge=325 end=354exit 0 already on main
+13:58:27 #280831 run 49075405079.1: 155s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=66 decide=66 bloblocal=66 lintrefapi=70 lintremote=141 lintprep=142 indexed=143 lint=143 earlyonmain=143 premerge=143 end=155exit 0 already on main
+13:58:27 #280823 run 49075561557.1: 161s  Tphases=pr=0 prquery=1 headfetchfail=35 refs=46 decide=46 bloblocal=46 lintremote=146 lintprep=148 indexed=148 lint=152 earlyonmain=152 premerge=152 end=161exit 0 already on main
+13:58:27 #167939 run b167939-4af72cfc922b-r1797256486.3: held: statement mo-375068 is flagged (content/open_review.json on main), no verdict yet
+13:58:29 #176447 run b176447-67f54a3b959e-r1797256507.3: 1s  Tphases=pr=0 end=1exit 0 
+13:58:55 #280827 run 49075754328.1: 186s  Tphases=pr=1 prquery=1 headfetchfail=33 refs=42 decide=43 bloblocal=43 lintremote=151 lintprep=153 indexed=154 lint=155 earlyonmain=155 premerge=155 end=186exit 0 already on main
+13:58:55 #280786 run 49077515911.1: 80s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=68 decide=68 bloblocal=68 lintremote=71 lintprep=72 indexed=72 lint=78 earlyonmain=78 premerge=78 end=79exit 0 already on main
+13:58:58 #280787 run 49075694045.1: 253s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=72 decide=73 bloblocal=73 lintrefapi=76 lintremote=211 lintprep=213 indexed=213 lint=217 orderstart=217 orderclear=217 premerge=217 end=252exit 1 
+    slot clean: 5 files, 73 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_0EzWpW:375s)
+    git merge (1): the pull request's head moved (refs/pull/280787/head: unread, checked 59e5ad3c407bf74401ee2e6aff61838c033354f2)
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=72 decide=73 bloblocal=73 lintrefapi=76 lintremote=211 lintprep=213 indexed=213 lint=217 orderstart=217 orderclear=217 premerge=217 end=252
+13:58:58 #280787 run 49075694045.1: worker failed before a decision, retained for retry
+13:59:00 #280821 run 49075369434.1: 194s  Tphases=pr=0 prquery=1 headfetchfail=33 refs=66 decide=67 bloblocal=67 lintrefapi=70 lintremote=148 lintprep=149 indexed=149 lint=150 orderstart=150 orderunknown=158 premerge=158 end=194exit 1 
+    slot clean: 8 files, 26 MB, 0 leftover lock/tmp
+    git merge (1): the pull request's head moved (refs/pull/280821/head: unread, checked 8131892b6d8186f873e97134ecb3f757a280a1f2)
+    Tphases=pr=0 prquery=1 headfetchfail=33 refs=66 decide=67 bloblocal=67 lintrefapi=70 lintremote=148 lintprep=149 indexed=149 lint=150 orderstart=150 orderunknown=158 premerge=158 end=194
+13:59:00 #280821 run 49075369434.1: worker failed before a decision, retained for retry
+13:59:00 #280833 run 49075314987.1: 184s  Tphases=pr=0 prquery=0 headfetchfail=32 refs=40 decide=40 bloblocal=40 lintrefapi=43 lintremote=116 lintprep=116 indexed=117 lint=117 orderstart=117 orderunknown=148 premerge=148 end=184exit 1 
+    git merge (1): the pull request's head moved (refs/pull/280833/head: unread, checked ec23ab060be37a1a12c50725461a341f9b6ade86)
+    Tphases=pr=0 prquery=0 headfetchfail=32 refs=40 decide=40 bloblocal=40 lintrefapi=43 lintremote=116 lintprep=116 indexed=117 lint=117 orderstart=117 orderunknown=148 premerge=148 end=184
+13:59:00 #280833 run 49075314987.1: worker failed before a decision, retained for retry
+13:59:03 #280819 run 49075343491.1: 199s  Tphases=pr=0 prquery=0 headfetched=15 graphfail=75 refs=136 decide=136 bloblocal=136 lintrefapi=139 lintremote=156 lintprep=159 indexed=159 lint=168 earlyonmain=168 premerge=168 end=199exit 0 already on main
+13:59:07 #280718 run 49074423311.1: 93s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=93 decide=93 blobapi=93 end=93exit 1 
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=31 refs=93 decide=93 blobapi=93 end=93
+13:59:07 #280718 run 49074423311.1: worker failed before a decision, retained for retry
+13:59:08 #280735 run 49074422781.1: 94s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=88 decide=88 bloblocal=88 lintremote=90 lintprep=91 indexed=91 lint=93 earlyonmain=93 premerge=93 end=94exit 0 already on main
+13:59:15 #280793 run 49078705727.1: 46s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=41 decide=41 bloblocal=41 lintremote=43 lintprep=44 indexed=44 lint=45 earlyonmain=45 premerge=45 end=46exit 0 already on main
+13:59:22 #280797 run 49075471848.1: 51s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=41 decide=42 bloblocal=42 lintremote=44 lintprep=44 indexed=45 lint=50 earlyonmain=50 premerge=50 end=51exit 0 already on main
+13:59:35 #161739 run b161739-8a138e1a2185.3: 93s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=93 end=93exit 0 
+13:59:35 #161739 run b161739-8a138e1a2185.3: held: statement mo-402575 is flagged, no verdict yet
+13:59:38 #280712 run 49075168355.1: 128s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintremote=96 lintprep=97 indexed=97 lint=99 earlyonmain=99 premerge=99 end=128exit 0 already on main
+13:59:40 #279853 run 49067141720.1: 132s  Tphases=pr=0 prquery=0 headfetchfail=29 refs=90 decide=90 blobapi=90 blobready=91 lintremote=94 lintprep=95 indexed=96 lint=96 orderstart=96 orderclear=96 premerge=96 end=131exit 1 
+    slot clean: 45 files, 29 MB, 0 leftover lock/tmp
+    git merge (1): the pull request's head moved (refs/pull/279853/head: unread, checked 3fcd98308b2443fc2777e3672040124e18717468)
+    Tphases=pr=0 prquery=0 headfetchfail=29 refs=90 decide=90 blobapi=90 blobready=91 lintremote=94 lintprep=95 indexed=96 lint=96 orderstart=96 orderclear=96 premerge=96 end=131
+13:59:40 #279853 run 49067141720.1: worker failed before a decision, retained for retry
+14:00:27 #280789 run 49075798325.1: 443s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=92 decide=93 blobapi=93 blobready=93 lintremote=137 lintprep=138 indexed=138 lint=143 orderstart=143 orderstop=443 end=443exit 1 
+    slot clean: 44 files, 4 MB, 0 leftover lock/tmp
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=92 decide=93 blobapi=93 blobready=93 lintremote=137 lintprep=138 indexed=138 lint=143 orderstart=143 orderstop=443 end=443
+14:00:27 #280789 run 49075798325.1: worker failed before a decision, retained for retry
+14:00:46 #280808 run 49075445479.1: 384s  Tphases=pr=0 prquery=1 headfetchfail=34 refs=73 decide=74 bloblocal=74 lintrefapi=77 lintremote=79 lintprep=81 indexed=81 lint=84 orderstart=84 orderstop=384 end=384exit 1 
+    slot clean: 8 files, 196 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_5CNoiZ:283s)
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=1 headfetchfail=34 refs=73 decide=74 bloblocal=74 lintrefapi=77 lintremote=79 lintprep=81 indexed=81 lint=84 orderstart=84 orderstop=384 end=384
+14:00:46 #280808 run 49075445479.1: worker failed before a decision, retained for retry
+14:01:05 #280814 run 49075567979.1: 338s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintrefapi=97 lintremote=296 lintprep=298 indexed=298 lint=303 orderstart=303 orderclear=303 premerge=303 end=338exit 1 
+    slot clean: 5 files, 69 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_5DXm3k:400s)
+    git merge (1): the pull request's head moved (refs/pull/280814/head: unread, checked 27ae3a3c3a5823227f5a97bd1fd8aa8d4619b955)
+    Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintrefapi=97 lintremote=296 lintprep=298 indexed=298 lint=303 orderstart=303 orderclear=303 premerge=303 end=338
+14:01:05 #280814 run 49075567979.1: worker failed before a decision, retained for retry
+14:01:44 #280747 run 49074530551.1: 250s  Tphases=pr=0 prquery=1 headfetched=30 graphready=47 headref=52 refs=52 decide=52 bloblocal=52 lintrefapi=56 lintremote=246 lintprep=247 indexed=247 lint=248 earlyonmain=248 premerge=248 end=250exit 0 already on main
+14:01:55 #280826 run 49075351635.1: 368s  Tphases=pr=0 prquery=1 headfetchfail=34 refs=69 decide=70 bloblocal=70 lintrefapi=74 lintremote=333 lintprep=334 indexed=334 lint=335 orderstart=335 orderclear=335 premerge=335 end=368exit 1 
+    slot clean: 8 files, 146 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_zDqxZl:456s)
+    git merge (1): the pull request's head moved (refs/pull/280826/head: unread, checked d0fc943b33287ba2b55660ad0e9310e937596b11)
+    Tphases=pr=0 prquery=1 headfetchfail=34 refs=69 decide=70 bloblocal=70 lintrefapi=74 lintremote=333 lintprep=334 indexed=334 lint=335 orderstart=335 orderclear=335 premerge=335 end=368
+14:01:55 #280826 run 49075351635.1: worker failed before a decision, retained for retry
+14:02:19 #271909 run 49128071684.1: 322s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=85 decide=85 bloblocal=86 lintremote=284 lintprep=284 indexed=285 lint=288 orderstart=288 orderclear=289 premerge=289 end=322exit 1 
+    slot clean: 0 files, 60 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_QNfTAq:65s)
+    git merge (1): the pull request's head moved (refs/pull/271909/head: unread, checked 101828e621988ab282577576b767957e59536f54)
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=85 decide=85 bloblocal=86 lintremote=284 lintprep=284 indexed=285 lint=288 orderstart=288 orderclear=289 premerge=289 end=322
+14:02:19 #271909 run 49128071684.1: worker failed before a decision, retained for retry
+14:02:39 #280800 run 49075500207.1: 140s  Tphases=pr=0 prquery=0 headfetchfail=32 refs=92 decide=93 blobapi=93 blobready=94 lintrefapi=97 lintremote=106 lintprep=106 indexed=106 lint=109 earlyonmain=109 premerge=109 end=140exit 0 already on main
+14:02:49 #280790 run 49075403035.1: 511s  Tphases=pr=0 prquery=0 headfetchfail=32 refs=70 decide=71 bloblocal=71 lintrefapi=74 lintremote=209 lintprep=210 indexed=210 lint=211 orderstart=211 orderstop=511 end=511exit 1 
+    slot clean: 44 files, 127 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_aj8164:69s)
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=0 headfetchfail=32 refs=70 decide=71 bloblocal=71 lintrefapi=74 lintremote=209 lintprep=210 indexed=210 lint=211 orderstart=211 orderstop=511 end=511
+14:02:49 #280790 run 49075403035.1: worker failed before a decision, retained for retry
+14:03:15 #280803 run 49077587533.1: 93s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=92 decide=93 blobapi=93 end=93exit 1 
+    slot clean: 55 files, 29 MB, 0 leftover lock/tmp
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=92 decide=93 blobapi=93 end=93
+14:03:15 #280803 run 49077587533.1: worker failed before a decision, retained for retry
+14:03:18 #280825 run 49075417750.1: 452s  Tphases=pr=0 prquery=0 headfetchfail=33 refs=62 decide=62 bloblocal=63 lintrefapi=66 lintremote=144 lintprep=145 indexed=145 lint=151 orderstart=151 orderstop=451 end=451exit 1 
+    slot clean: 8 files, 26 MB, 0 leftover lock/tmp
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=0 headfetchfail=33 refs=62 decide=62 bloblocal=63 lintrefapi=66 lintremote=144 lintprep=145 indexed=145 lint=151 orderstart=151 orderstop=451 end=451
+14:03:18 #280825 run 49075417750.1: worker failed before a decision, retained for retry
+14:03:25 #280832 run 49075327524.1: 449s  Tphases=pr=0 prquery=0 headfetchfail=32 refs=48 decide=48 bloblocal=48 lintrefapi=52 lintremote=145 lintprep=147 indexed=148 lint=149 orderstart=149 orderstop=449 end=449exit 1 
+    slot clean: 0 files, 12 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_c7ZREM:5s)
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=0 headfetchfail=32 refs=48 decide=48 bloblocal=48 lintrefapi=52 lintremote=145 lintprep=147 indexed=148 lint=149 orderstart=149 orderstop=449 end=449
+14:03:25 #280832 run 49075327524.1: worker failed before a decision, retained for retry
+14:03:34 #280817 run 49075627889.1: 471s  Tphases=pr=1 prquery=1 headfetchfail=35 refs=63 decide=63 bloblocal=63 lintrefapi=67 lintremote=160 lintprep=162 indexed=163 lint=171 orderstart=171 orderstop=471 end=471exit 1 
+    slot clean: 36 files, 52 MB, 0 leftover lock/tmp
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=1 prquery=1 headfetchfail=35 refs=63 decide=63 bloblocal=63 lintrefapi=67 lintremote=160 lintprep=162 indexed=163 lint=171 orderstart=171 orderstop=471 end=471
+14:03:34 #280817 run 49075627889.1: worker failed before a decision, retained for retry
+14:03:47 #280718 run 49074423311.1: 110s  Tphases=pr=0 prquery=1 headfetchfail=34 refs=94 decide=95 blobapi=95 blobready=95 lintrefapi=99 lintremote=106 lintprep=107 indexed=107 lint=108 earlyonmain=108 premerge=108 end=110exit 0 already on main
+14:03:51 #280846 run 49075443673.1: 375s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=67 decide=67 bloblocal=67 lintremote=69 lintprep=70 indexed=71 lint=75 orderstart=75 orderstop=375 end=375exit 1 
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=67 decide=67 bloblocal=67 lintremote=69 lintprep=70 indexed=71 lint=75 orderstart=75 orderstop=375 end=375
+14:03:51 #280846 run 49075443673.1: worker failed before a decision, retained for retry
+14:04:07 #280789 run 49075798325.1: 107s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=92 lintremote=100 lintprep=101 indexed=101 lint=105 earlyonmain=105 premerge=105 end=107exit 0 already on main
+14:04:19 #280784 run 49075284678.1: 350s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=42 decide=43 bloblocal=43 lintremote=44 lintprep=45 indexed=46 lint=50 orderstart=50 orderstop=350 end=350exit 1 
+    slot clean: 55 files, 119 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_V7skbo:171s)
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=42 decide=43 bloblocal=43 lintremote=44 lintprep=45 indexed=46 lint=50 orderstart=50 orderstop=350 end=350
+14:04:19 #280784 run 49075284678.1: worker failed before a decision, retained for retry
+14:04:43 #280804 run 49075514265.1: 264s  Tphases=pr=0 prquery=1 headfetchfail=35 refs=95 decide=96 blobapi=96 blobready=97 lintremote=247 lintprep=248 indexed=248 lint=249 earlyonmain=249 premerge=249 end=264exit 0 already on main
+14:04:46 #280695 run 49074545576.1: 257s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=92 decide=93 blobapi=93 blobready=94 lintrefapi=97 lintremote=252 lintprep=253 indexed=253 lint=255 earlyonmain=255 premerge=255 end=257exit 0 already on main
+14:04:57 #271926 run 49128033647.1: 190s  Tphases=pr=0 headfetchfail=31 refs=91 decide=91 blobapi=91 blobready=92 lintrefapi=96 lintremote=173 lintprep=174 indexed=175 lint=179 orderstart=179 orderclear=180 premerge=180 end=190exit 1 
+    slot clean: 7 files, 26 MB, 0 leftover lock/tmp
+    git merge (1): the pull request's head moved (refs/pull/271926/head: none, checked dd2fa77a6da43fef0ccee83e1ccaf6998340b2aa)
+    Tphases=pr=0 headfetchfail=31 refs=91 decide=91 blobapi=91 blobready=92 lintrefapi=96 lintremote=173 lintprep=174 indexed=175 lint=179 orderstart=179 orderclear=180 premerge=180 end=190
+14:04:57 #271926 run 49128033647.1: worker failed before a decision, retained for retry
+14:05:02 #280851 run 49075744315.1: 283s  Tphases=pr=0 prquery=1 headfetchfail=34 refs=93 decide=94 bloblocal=94 lintrefapi=97 lintremote=246 lintprep=247 indexed=248 lint=248 orderstart=248 orderclear=248 premerge=248 end=283exit 1 
+    slot clean: 56 files, 113 MB, 0 leftover lock/tmp
+    git merge (1): the pull request's head moved (refs/pull/280851/head: unread, checked f1d1db439231bf91d0703f0f863e9aec27707129)
+    Tphases=pr=0 prquery=1 headfetchfail=34 refs=93 decide=94 bloblocal=94 lintrefapi=97 lintremote=246 lintprep=247 indexed=248 lint=248 orderstart=248 orderclear=248 premerge=248 end=283
+14:05:02 #280851 run 49075744315.1: worker failed before a decision, retained for retry
+14:05:08 #280826 run 49075351635.1: 99s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=39 decide=39 bloblocal=39 lintrefapi=42 lintreuse=42 lintprep=64 indexed=64 lint=64 orderstart=64 orderclear=64 premerge=64 end=99exit 1 
+    git merge (1): the pull request's head moved (refs/pull/280826/head: unread, checked d0fc943b33287ba2b55660ad0e9310e937596b11)
+    Tphases=pr=0 prquery=1 headfetchfail=31 refs=39 decide=39 bloblocal=39 lintrefapi=42 lintreuse=42 lintprep=64 indexed=64 lint=64 orderstart=64 orderclear=64 premerge=64 end=99
+14:05:08 #280826 run 49075351635.1: worker failed before a decision, retained for retry
+14:05:41 #280843 run 49075562669.1: 532s  Tphases=pr=0 prquery=0 headfetchfail=33 refs=94 decide=95 blobapi=95 blobready=95 lintrefapi=99 lintremote=505 lintprep=506 indexed=507 lint=510 earlyonmain=510 premerge=510 end=532exit 0 already on main
+14:05:41 #280801 run 49075494949.1: 322s  Tphases=pr=0 prquery=0 headfetchfail=32 refs=93 decide=93 blobapi=93 blobready=94 lintrefapi=98 lintremote=289 lintprep=290 indexed=290 lint=291 earlyonmain=291 premerge=291 end=322exit 0 already on main
+14:05:52 #280852 run 49075285041.1: 333s  Tphases=pr=0 prquery=1 headfetchfail=35 refs=96 decide=96 blobapi=96 blobready=97 lintremote=288 lintprep=289 indexed=290 lint=298 orderstart=298 orderclear=298 premerge=298 end=333exit 1 
+    slot clean: 56 files, 159 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_gK97cx:199s)
+    git merge (1): the pull request's head moved (refs/pull/280852/head: unread, checked 727c71df444174ff9392c138e202dbc31bb34fe8)
+    Tphases=pr=0 prquery=1 headfetchfail=35 refs=96 decide=96 blobapi=96 blobready=97 lintremote=288 lintprep=289 indexed=290 lint=298 orderstart=298 orderclear=298 premerge=298 end=333
+14:05:52 #280852 run 49075285041.1: worker failed before a decision, retained for retry
+14:05:55 #280825 run 49075417750.1: 94s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=94exit 1 
+    slot clean: 56 files, 28 MB, 0 leftover lock/tmp
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=94
+14:05:55 #280825 run 49075417750.1: worker failed before a decision, retained for retry
+14:06:27 #280803 run 49077587533.1: 154s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=92 lintrefapi=96 lintremote=111 lintprep=112 indexed=112 lint=118 orderstart=118 orderclear=118 premerge=119 end=154exit 1 
+    slot clean: 56 files, 29 MB, 0 leftover lock/tmp
+    git merge (1): the pull request's head moved (refs/pull/280803/head: unread, checked 073b6d3a0ab275bce035047e059320687478ee30)
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=92 lintrefapi=96 lintremote=111 lintprep=112 indexed=112 lint=118 orderstart=118 orderclear=118 premerge=119 end=154
+14:06:27 #280803 run 49077587533.1: worker failed before a decision, retained for retry
+14:06:55 #280853 run 49075359106.1: 396s  Tphases=pr=0 prquery=1 headfetchfail=34 refs=42 decide=42 bloblocal=42 lintremote=86 lintprep=87 indexed=87 lint=96 orderstart=96 orderstop=396 end=396exit 1 
+    slot clean: 53 files, 4 MB, 0 leftover lock/tmp
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=1 headfetchfail=34 refs=42 decide=42 bloblocal=42 lintremote=86 lintprep=87 indexed=87 lint=96 orderstart=96 orderstop=396 end=396
+14:06:55 #280853 run 49075359106.1: worker failed before a decision, retained for retry
+14:06:56 #280833 run 49075314987.1: 200s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=76 decide=76 bloblocal=76 lintrefapi=79 lintremote=164 lintprep=165 indexed=165 lint=165 orderstart=165 orderclear=165 premerge=165 end=200exit 1 
+    slot clean: 74 files, 91 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_7vX8hC:400s)
+    git merge (1): the pull request's head moved (refs/pull/280833/head: unread, checked ec23ab060be37a1a12c50725461a341f9b6ade86)
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=76 decide=76 bloblocal=76 lintrefapi=79 lintremote=164 lintprep=165 indexed=165 lint=165 orderstart=165 orderclear=165 premerge=165 end=200
+14:06:56 #280833 run 49075314987.1: worker failed before a decision, retained for retry
+14:08:10 #280840 run 49075415903.1: 92s  Tphases=pr=0 prquery=0 headfetchfail=30 refs=91 decide=91 blobapi=91 end=92exit 1 
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=0 headfetchfail=30 refs=91 decide=91 blobapi=91 end=92
+14:08:10 #280840 run 49075415903.1: worker failed before a decision, retained for retry
+14:08:59 #280775 run 49075427192.1: 1046s  Tphases=pr=0 prquery=0 headfetchfail=37 refs=98 decide=98 blobapi=98 blobready=98 lintrefapi=102 lintremote=132 lintprep=133 indexed=133 lint=138 orderstart=138 ordersame=245 premerge=247 end=1045exit 1 
+    slot clean: 142 files, 723 MB, 3 leftover lock/tmp (objects/pack/tmp_pack_3eFtt2:152s objects/pack/tmp_pack_4S2hSv:389s objects/pack/tmp_pack_H6fooz:362s)
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headfetchfail=37 refs=98 decide=98 blobapi=98 blobready=98 lintrefapi=102 lintremote=132 lintprep=133 indexed=133 lint=138 orderstart=138 ordersame=245 premerge=247 end=1045
+14:08:59 #280775 run 49075427192.1: worker failed before a decision, retained for retry
+14:09:00 #280842 run 49075334572.1: 731s  Tphases=pr=0 prquery=0 headfetchfail=32 refs=93 decide=94 blobapi=94 blobready=95 lintrefapi=98 lintremote=276 lintprep=276 indexed=277 lint=277 orderstart=277 orderclear=277 premerge=277 end=731exit 1 
+    slot clean: 44 files, 49 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_iVUQ6q:209s)
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headfetchfail=32 refs=93 decide=94 blobapi=94 blobready=95 lintrefapi=98 lintremote=276 lintprep=276 indexed=277 lint=277 orderstart=277 orderclear=277 premerge=277 end=731
+14:09:00 #280842 run 49075334572.1: worker failed before a decision, retained for retry
+14:09:00 #280772 run 49074796169.1: 1047s  Tphases=pr=0 prquery=1 headfetchfail=36 refs=96 decide=97 blobapi=97 blobready=97 lintrefapi=101 lintremote=112 lintprep=116 indexed=117 lint=118 orderstart=118 orderclear=118 premerge=119 end=1047exit 1 
+    slot clean: 25 files, 27 MB, 0 leftover lock/tmp
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 headfetchfail=36 refs=96 decide=97 blobapi=97 blobready=97 lintrefapi=101 lintremote=112 lintprep=116 indexed=117 lint=118 orderstart=118 orderclear=118 premerge=119 end=1047
+14:09:00 #280772 run 49074796169.1: worker failed before a decision, retained for retry
+14:09:02 #280844 run 49075291058.1: 733s  Tphases=pr=0 prquery=0 headfetchfail=33 refs=94 decide=95 blobapi=95 blobready=95 lintrefapi=99 lintremote=415 lintprep=415 indexed=416 lint=418 orderstart=418 orderclear=418 premerge=418 end=733exit 1 
+    slot clean: 73 files, 110 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_wu5GKq:68s)
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headfetchfail=33 refs=94 decide=95 blobapi=95 blobready=95 lintrefapi=99 lintremote=415 lintprep=415 indexed=416 lint=418 orderstart=418 orderclear=418 premerge=418 end=733
+14:09:02 #280844 run 49075291058.1: worker failed before a decision, retained for retry
+14:09:03 #280810 run 49075568609.1: 850s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 blobready=93 lintremote=96 lintprep=97 indexed=97 lint=101 orderstart=101 orderclear=101 premerge=101 end=850exit 1 
+    slot clean: 60 files, 45 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_gWQCbd:93s)
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 blobready=93 lintremote=96 lintprep=97 indexed=97 lint=101 orderstart=101 orderclear=101 premerge=101 end=850
+14:09:03 #280810 run 49075568609.1: worker failed before a decision, retained for retry
+14:09:03 #280841 run 49075344277.1: 777s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintrefapi=96 lintremote=125 lintprep=126 indexed=127 lint=131 orderstart=131 orderunknown=138 premerge=138 end=777exit 1 
+    slot clean: 44 files, 42 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_FELaSx:166s)
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintrefapi=96 lintremote=125 lintprep=126 indexed=127 lint=131 orderstart=131 orderunknown=138 premerge=138 end=777
+14:09:03 #280841 run 49075344277.1: worker failed before a decision, retained for retry
+14:09:04 #280788 run 49075488910.1: 967s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintrefapi=97 lintremote=105 lintprep=106 indexed=106 lint=113 orderstart=113 orderclear=113 premerge=113 end=967exit 1 
+    slot clean: 24 files, 3 MB, 0 leftover lock/tmp
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintrefapi=97 lintremote=105 lintprep=106 indexed=106 lint=113 orderstart=113 orderclear=113 premerge=113 end=967
+14:09:04 #280788 run 49075488910.1: worker failed before a decision, retained for retry
+14:09:05 #280854 run 49075483115.1: 526s  Tphases=pr=0 prquery=1 headfetchfail=35 refs=70 decide=70 bloblocal=70 lintrefapi=74 lintremote=243 lintprep=244 indexed=245 lint=245 orderstart=246 ordersame=525 end=526exit 1 
+    slot clean: 56 files, 91 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_gcM2pH:304s)
+    waiting for an older checked writer on proofs/mo-471802.lean
+    Tphases=pr=0 prquery=1 headfetchfail=35 refs=70 decide=70 bloblocal=70 lintrefapi=74 lintremote=243 lintprep=244 indexed=245 lint=245 orderstart=246 ordersame=525 end=526
+14:09:05 #280854 run 49075483115.1: worker failed before a decision, retained for retry
+14:09:07 #280723 run 49074495842.1: 638s  Tphases=pr=0 prquery=0 headfetchfail=32 refs=42 decide=42 bloblocal=42 lintremote=44 lintprep=45 indexed=46 lint=46 orderstart=46 orderclear=46 premerge=46 end=638exit 1 
+    slot clean: 74 files, 140 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_OueOCP:82s)
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headfetchfail=32 refs=42 decide=42 bloblocal=42 lintremote=44 lintprep=45 indexed=46 lint=46 orderstart=46 orderclear=46 premerge=46 end=638
+14:09:07 #280723 run 49074495842.1: worker failed before a decision, retained for retry
+14:09:46 #280808 run 49075445479.1: 425s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintremote=123 lintprep=124 indexed=124 lint=125 orderstart=125 orderstop=425 end=425exit 1 
+    slot clean: 71 files, 40 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_O4mUIM:39s)
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintremote=123 lintprep=124 indexed=124 lint=125 orderstart=125 orderstop=425 end=425
+14:09:46 #280808 run 49075445479.1: worker failed before a decision, retained for retry
+14:09:52 #280787 run 49075694045.1: 490s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=92 decide=92 blobapi=92 blobready=93 lintrefapi=96 lintremote=182 lintprep=183 indexed=184 lint=190 orderstart=190 orderstop=490 end=490exit 1 
+    slot clean: 53 files, 122 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_tpPbGW:273s)
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=92 decide=92 blobapi=92 blobready=93 lintrefapi=96 lintremote=182 lintprep=183 indexed=184 lint=190 orderstart=190 orderstop=490 end=490
+14:09:52 #280787 run 49075694045.1: worker failed before a decision, retained for retry
+14:10:17 #280847 run 49078613277.1: 598s  Tphases=pr=0 prquery=1 headfetchfail=34 refs=95 decide=96 blobapi=96 blobready=97 lintremote=288 lintprep=289 indexed=290 lint=298 orderstart=298 orderstop=598 end=598exit 1 
+    slot clean: 74 files, 29 MB, 0 leftover lock/tmp
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=1 headfetchfail=34 refs=95 decide=96 blobapi=96 blobready=97 lintremote=288 lintprep=289 indexed=290 lint=298 orderstart=298 orderstop=598 end=598
+14:10:17 #280847 run 49078613277.1: worker failed before a decision, retained for retry
+14:10:25 #271913 run 49127550476.1: 134s  Tphases=pr=0 prquery=1 headfetchfail=36 refs=97 decide=97 blobapi=97 blobready=98 lintreuse=98 lintprep=99 indexed=99 lint=101 orderstart=101 orderclear=101 premerge=101 end=134exit 1 
+    git merge (1): the pull request's head moved (refs/pull/271913/head: unread, checked c16c7dcebf47286a76b29f98fea20a2fa41efe5f)
+    Tphases=pr=0 prquery=1 headfetchfail=36 refs=97 decide=97 blobapi=97 blobready=98 lintreuse=98 lintprep=99 indexed=99 lint=101 orderstart=101 orderclear=101 premerge=101 end=134
+14:10:25 #271913 run 49127550476.1: worker failed before a decision, retained for retry
+14:10:42 #280817 run 49075627889.1: 394s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=41 decide=41 bloblocal=41 lintrefapi=45 lintprep=350 indexed=350 lint=359 orderstart=359 orderclear=359 premerge=359 end=394exit 1 
+    slot clean: 53 files, 152 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_BboBqT:10s)
+    git merge (1): the pull request's head moved (refs/pull/280817/head: unread, checked 7cbd8e2f667630ab7d8dcf0713cf32d69bcdbd20)
+    Tphases=pr=0 prquery=1 headfetchfail=31 refs=41 decide=41 bloblocal=41 lintrefapi=45 lintprep=350 indexed=350 lint=359 orderstart=359 orderclear=359 premerge=359 end=394
+14:10:42 #280817 run 49075627889.1: worker failed before a decision, retained for retry
+14:11:30 #294062 run 49303782637.1: 63s  Tphases=pr=0 headfetchfail=36 refs=61 decide=62 lint=62 end=63exit 0 
+14:11:33 #280736 run 49074488139.1: 1200s  Tphases=pr=0 prquery=1 headfetchfail=35 refs=96 decide=97 blobapi=97 blobready=97 lintrefapi=101 lintremote=174 lintprep=176 indexed=176 lint=177 orderstart=177 orderclear=177 premerge=177 end=1200exit 124 
+    slot clean: 25 files, 27 MB, 0 leftover lock/tmp
+    Tphases=pr=0 prquery=1 headfetchfail=35 refs=96 decide=97 blobapi=97 blobready=97 lintrefapi=101 lintremote=174 lintprep=176 indexed=176 lint=177 orderstart=177 orderclear=177 premerge=177 end=1200
+14:11:33 #280736 run 49074488139.1: worker failed before a decision, retained for retry
+14:11:45 #280810 run 49075568609.1: 93s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=93 blobapi=93 end=93exit 1 
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=93 blobapi=93 end=93
+14:11:45 #280810 run 49075568609.1: worker failed before a decision, retained for retry
+14:11:47 #280841 run 49075344277.1: 94s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=93 blobapi=93 end=94exit 1 
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=93 blobapi=93 end=94
+14:11:47 #280841 run 49075344277.1: worker failed before a decision, retained for retry
+14:11:51 #280837 run 49075801770.1: 401s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintreuse=93 lintprep=93 indexed=93 lint=101 orderstart=101 orderstop=401 end=401exit 1 
+    slot clean: 3 files, 24 MB, 0 leftover lock/tmp
+    filing order: still waiting after 300s for 2 earlier review(s); retried later
+    Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintreuse=93 lintprep=93 indexed=93 lint=101 orderstart=101 orderstop=401 end=401
+14:11:51 #280837 run 49075801770.1: worker failed before a decision, retained for retry
+14:11:52 #280802 run 49075692531.1: 693s  Tphases=pr=0 prquery=0 headfetchfail=34 refs=95 decide=95 blobapi=95 blobready=97 lintremote=288 lintprep=289 indexed=290 lint=292 orderstart=292 orderclear=292 premerge=293 end=693exit 1 
+    slot clean: 73 files, 29 MB, 0 leftover lock/tmp
+    git merge (3): durable group publication not confirmed
+    Tphases=pr=0 prquery=0 headfetchfail=34 refs=95 decide=95 blobapi=95 blobready=97 lintremote=288 lintprep=289 indexed=290 lint=292 orderstart=292 orderclear=292 premerge=293 end=693
+14:11:53 #280802 run 49075692531.1: worker failed before a decision, retained for retry
+14:11:57 #280833 run 49075314987.1: 139s  Tphases=pr=0 prquery=0 headfetchfail=32 refs=92 decide=93 blobapi=93 blobready=93 lintremote=102 lintprep=103 indexed=104 lint=104 orderstart=104 orderclear=104 premerge=104 end=139exit 1 
+    slot clean: 56 files, 115 MB, 0 leftover lock/tmp
+    git merge (1): the pull request's head moved (refs/pull/280833/head: unread, checked ec23ab060be37a1a12c50725461a341f9b6ade86)
+    Tphases=pr=0 prquery=0 headfetchfail=32 refs=92 decide=93 blobapi=93 blobready=93 lintremote=102 lintprep=103 indexed=104 lint=104 orderstart=104 orderclear=104 premerge=104 end=139
+14:11:57 #280833 run 49075314987.1: worker failed before a decision, retained for retry
+14:12:04 #280826 run 49075351635.1: 370s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=41 decide=41 bloblocal=41 lintremote=331 lintprep=334 indexed=334 lint=334 orderstart=335 orderclear=335 premerge=335 end=370exit 1 
+    slot clean: 53 files, 44 MB, 2 leftover lock/tmp (objects/pack/tmp_pack_GhIUBJ:233s objects/pack/tmp_pack_cykwan:241s)
+    git merge (1): the pull request's head moved (refs/pull/280826/head: unread, checked d0fc943b33287ba2b55660ad0e9310e937596b11)
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=41 decide=41 bloblocal=41 lintremote=331 lintprep=334 indexed=334 lint=334 orderstart=335 orderclear=335 premerge=335 end=370
+14:12:05 #280826 run 49075351635.1: worker failed before a decision, retained for retry
+14:12:08 #280723 run 49074495842.1: 146s  Tphases=pr=0 prquery=0 headfetchfail=30 refs=91 decide=91 blobapi=92 blobready=92 lintreuse=93 lintprep=136 indexed=137 lint=137 orderstart=138 orderclear=138 premerge=138 end=146exit 1 
+    git merge (1): the pull request's head moved (refs/pull/280723/head: none, checked a0fe576493b555a1f12e0a820e5faaa51938c542)
+    Tphases=pr=0 prquery=0 headfetchfail=30 refs=91 decide=91 blobapi=92 blobready=92 lintreuse=93 lintprep=136 indexed=137 lint=137 orderstart=138 orderclear=138 premerge=138 end=146
+14:12:08 #280723 run 49074495842.1: worker failed before a decision, retained for retry
+14:12:31 #109352 run b109352-22683a234881.3: 1200s  Tphases=pr=0 prfallback=1 headfetchfail=33 refs=81 decide=81 bloblocal=81 lintrefapi=85 lintremote=115 lintprep=117 indexed=118 lint=118 orderstart=118 orderclear=118 premerge=118 end=1200exit 124 
+    slot clean: 3 files, 25 MB, 0 leftover lock/tmp
+    Tphases=pr=0 prfallback=1 headfetchfail=33 refs=81 decide=81 bloblocal=81 lintrefapi=85 lintremote=115 lintprep=117 indexed=118 lint=118 orderstart=118 orderclear=118 premerge=118 end=1200
+14:12:31 #109352 run b109352-22683a234881.3: worker failed before a decision, retained for retry
+14:12:31 #279878 run 49292145298.1: 1200s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=78 decide=78 bloblocal=78 lintremote=117 lintprep=118 indexed=119 lint=122 orderstart=122 orderclear=122 premerge=122 end=1200exit 124 
+    slot clean: 3 files, 90 MB, 0 leftover lock/tmp
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=78 decide=78 bloblocal=78 lintremote=117 lintprep=118 indexed=119 lint=122 orderstart=122 orderclear=122 premerge=122 end=1200
+14:12:32 #279878 run 49292145298.1: worker failed before a decision, retained for retry
+14:12:57 #280608 run 49073258055.1: 927s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintremote=95 lintprep=97 indexed=97 lint=97 orderstart=97 orderclear=97 premerge=97 end=927exit 1 
+    slot clean: 52 files, 4 MB, 0 leftover lock/tmp
+    git merge (3): writer cooldown
+    Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=92 blobapi=92 blobready=93 lintremote=95 lintprep=97 indexed=97 lint=97 orderstart=97 orderclear=97 premerge=97 end=927
+14:12:57 #280608 run 49073258055.1: worker failed before a decision, retained for retry
+14:12:57 #280848 run 49075475007.1: 758s  Tphases=pr=0 prquery=1 headfetchfail=34 refs=92 decide=92 bloblocal=92 lintrefapi=95 lintremote=265 lintprep=267 indexed=267 lint=274 orderstart=274 orderclear=274 premerge=274 end=758exit 1 
+    slot clean: 56 files, 32 MB, 0 leftover lock/tmp
+    git merge (3): writer cooldown
+    Tphases=pr=0 prquery=1 headfetchfail=34 refs=92 decide=92 bloblocal=92 lintrefapi=95 lintremote=265 lintprep=267 indexed=267 lint=274 orderstart=274 orderclear=274 premerge=274 end=758
+14:12:57 #280848 run 49075475007.1: worker failed before a decision, retained for retry
+14:12:57 #280806 run 49075454592.1: 1116s  Tphases=pr=0 prquery=1 headfetchfail=69 refs=127 decide=127 bloblocal=127 lintremote=129 lintprep=130 indexed=130 lint=134 orderstart=134 orderclear=134 premerge=134 merged=1114 end=1115exit 0 merged by git
+14:12:58 #280815 run 49075450765.1: 1047s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 blobready=94 lintrefapi=97 lintremote=154 lintprep=155 indexed=155 lint=158 orderstart=158 orderclear=158 premerge=158 end=1047exit 1 
+    slot clean: 24 files, 63 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_jd7xyT:403s)
+    git merge (3): writer cooldown
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 blobready=94 lintrefapi=97 lintremote=154 lintprep=155 indexed=155 lint=158 orderstart=158 orderclear=158 premerge=158 end=1047
+14:12:58 #280815 run 49075450765.1: worker failed before a decision, retained for retry
+14:12:58 #280818 run 49075730369.1: 1035s  Tphases=pr=1 prquery=1 headfetched=16 graphfail=135 refs=160 decide=161 bloblocal=161 lintrefapi=165 lintprep=465 indexed=465 lint=466 orderstart=466 orderclear=466 premerge=466 end=1035exit 1 
+    slot clean: 3 files, 24 MB, 0 leftover lock/tmp
+    git merge (3): writer cooldown
+    Tphases=pr=1 prquery=1 headfetched=16 graphfail=135 refs=160 decide=161 bloblocal=161 lintrefapi=165 lintprep=465 indexed=465 lint=466 orderstart=466 orderclear=466 premerge=466 end=1035
+14:12:58 #280818 run 49075730369.1: worker failed before a decision, retained for retry
+14:12:58 #280774 run 49075212629.1: 1055s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 blobready=94 lintrefapi=98 lintremote=106 lintprep=107 indexed=107 lint=109 orderstart=109 orderclear=109 premerge=109 end=1055exit 1 
+    slot clean: 60 files, 4 MB, 0 leftover lock/tmp
+    git merge (3): writer cooldown
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 blobready=94 lintrefapi=98 lintremote=106 lintprep=107 indexed=107 lint=109 orderstart=109 orderclear=109 premerge=109 end=1055
+14:12:58 #280774 run 49075212629.1: worker failed before a decision, retained for retry
+14:12:59 #280807 run 49079026111.1: 1116s group commit: 5 merges fetch=165.611908325s build=10.253716784s push=55.796870971s builder=index prefetch-delta ordinary-early=0s prebuilt=0 slot=44 requests=19 Tphases=pr=0 prquery=1 headfetchfail=34 refs=73 decide=74 bloblocal=74 lintrefapi=77 lintremote=80 lintprep=81 indexed=82 lint=87 orderstart=87 orderunknown=127 premerge=127 merged=1114 end=1116exit 0 merged by git
+14:13:01 #280850 run 49075463327.1: 761s  Tphases=pr=0 prquery=1 headfetchfail=34 refs=73 decide=73 bloblocal=73 lintrefapi=77 lintremote=296 lintprep=297 indexed=297 lint=297 orderstart=297 orderclear=297 premerge=297 end=761exit 1 
+    slot clean: 53 files, 4 MB, 0 leftover lock/tmp
+    git merge (3): writer cooldown
+    Tphases=pr=0 prquery=1 headfetchfail=34 refs=73 decide=73 bloblocal=73 lintrefapi=77 lintremote=296 lintprep=297 indexed=297 lint=297 orderstart=297 orderclear=297 premerge=297 end=761
+14:13:01 #280850 run 49075463327.1: worker failed before a decision, retained for retry
+14:13:01 #280845 run 49075446859.1: 972s  Tphases=pr=0 prquery=1 headfetchfail=33 refs=91 decide=92 bloblocal=92 lintremote=109 lintprep=110 indexed=110 lint=110 orderstart=110 orderclear=110 premerge=110 end=972exit 1 
+    slot clean: 44 files, 43 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_5TfwZO:209s)
+    git merge (3): writer cooldown
+    Tphases=pr=0 prquery=1 headfetchfail=33 refs=91 decide=92 bloblocal=92 lintremote=109 lintprep=110 indexed=110 lint=110 orderstart=110 orderclear=110 premerge=110 end=972
+14:13:01 #280845 run 49075446859.1: worker failed before a decision, retained for retry
+14:13:01 #280816 run 49075565463.1: 1038s  Tphases=pr=0 prquery=1 headfetched=15 graphfail=75 refs=135 decide=136 bloblocal=136 lintrefapi=139 lintremote=148 lintprep=149 indexed=150 lint=156 orderstart=156 orderclear=156 premerge=157 end=1038exit 1 
+    slot clean: 44 files, 36 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_gteHTe:143s)
+    git merge (3): writer cooldown
+    Tphases=pr=0 prquery=1 headfetched=15 graphfail=75 refs=135 decide=136 bloblocal=136 lintrefapi=139 lintremote=148 lintprep=149 indexed=150 lint=156 orderstart=156 orderclear=156 premerge=157 end=1038
+14:13:01 #280816 run 49075565463.1: worker failed before a decision, retained for retry
+14:13:02 #280785 run 49075737927.1: 1230s  exit 137 
+    slot clean: 3 files, 24 MB, 0 leftover lock/tmp
+14:13:02 #280785 run 49075737927.1: worker failed before a decision, retained for retry
+14:13:02 #280809 run 49075438986.1: 1120s  Tphases=pr=0 prquery=1 headfetchfail=69 refs=127 decide=127 bloblocal=127 lintremote=129 lintprep=129 indexed=130 lint=133 orderstart=133 orderclear=133 premerge=133 merged=1118 end=1120exit 0 merged by git
+14:13:05 #280847 run 49078613277.1: 93s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=93exit 1 
+    slot clean: 7 files, 3 MB, 0 leftover lock/tmp
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=93 decide=93 blobapi=93 end=93
+14:13:06 #280847 run 49078613277.1: worker failed before a decision, retained for retry
+14:13:08 #280803 run 49077587533.1: 143s  Tphases=pr=0 prquery=1 headfetchfail=32 refs=46 decide=47 bloblocal=47 lintrefapi=50 lintremote=101 lintprep=103 indexed=104 lint=109 orderstart=109 orderclear=109 premerge=110 end=143exit 1 
+    slot clean: 3 files, 177 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_Rzl1Bo:347s)
+    git merge (1): the pull request's head moved (refs/pull/280803/head: unread, checked 073b6d3a0ab275bce035047e059320687478ee30)
+    Tphases=pr=0 prquery=1 headfetchfail=32 refs=46 decide=47 bloblocal=47 lintrefapi=50 lintremote=101 lintprep=103 indexed=104 lint=109 orderstart=109 orderclear=109 premerge=110 end=143
+14:13:08 #280803 run 49077587533.1: worker failed before a decision, retained for retry
+14:13:25 #280775 run 49075427192.1: 199s  Tphases=pr=0 prquery=1 headfetchfail=31 refs=92 decide=93 blobapi=93 blobready=93 lintreuse=94 lintprep=157 indexed=158 lint=166 earlyonmain=166 premerge=166 end=199exit 0 already on main
+14:13:33 #280832 run 49075327524.1: 527s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=39 decide=39 bloblocal=39 lintrefapi=43 lintremote=400 lintprep=402 indexed=403 lint=406 orderstart=406 ordersame=492 premerge=494 end=527exit 1 
+    slot clean: 71 files, 40 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_4geIWt:165s)
+    git merge (1): the pull request's head moved (refs/pull/280832/head: unread, checked 70d36fdd3efe7887a52acb0255b24326c43686ed)
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=39 decide=39 bloblocal=39 lintrefapi=43 lintremote=400 lintprep=402 indexed=403 lint=406 orderstart=406 ordersame=492 premerge=494 end=527
+14:13:33 #280832 run 49075327524.1: worker failed before a decision, retained for retry
+14:13:34 #280854 run 49075483115.1: 95s  Tphases=pr=0 prquery=1 headfetchfail=34 refs=95 decide=95 blobapi=95 end=95exit 1 
+    slot clean: 53 files, 68 MB, 1 leftover lock/tmp (objects/pack/tmp_pack_hPUe7K:43s)
+    gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)
+    Tphases=pr=0 prquery=1 headfetchfail=34 refs=95 decide=95 blobapi=95 end=95
+14:13:35 #280854 run 49075483115.1: worker failed before a decision, retained for retry
+14:13:43 #280825 run 49075417750.1: 406s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=91 decide=92 blobapi=92 blobready=92 lintremote=100 lintprep=101 indexed=101 lint=106 orderstart=106 orderstop=406 end=406exit 1 
+    slot clean: 56 files, 29 MB, 0 leftover lock/tmp
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=91 decide=92 blobapi=92 blobready=92 lintremote=100 lintprep=101 indexed=101 lint=106 orderstart=106 orderstop=406 end=406
+14:13:43 #280825 run 49075417750.1: worker failed before a decision, retained for retry
+14:14:41 queue: 61 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+14:13:09 #109927 run b109927-42d743bbea98-r1797254730.3: held (tools/merger_hold.txt), review slot left available
+14:13:09 #120043 run b120043-84fff5ac8c9e-r1797245972.3: held (tools/merger_hold.txt), review slot left available
+14:13:09 #120866 run b120866-64062433239e-r1797247298.3: held (tools/merger_hold.txt), review slot left available
+14:13:09 #120889 run b120889-d2c5d0dea765-r1797255525.3: held (tools/merger_hold.txt), review slot left available
+14:14:41 #149929 run b149929-d7f6f5ea0624-r1797256548.3: held: statement mo-279602 is flagged (content/open_review.json on main), no verdict yet
+14:14:42 #151533 run b151533-61fdbe1b7246-r1797256687.3: held: statement mo-106892 is flagged (content/open_review.json on main), no verdict yet
+14:14:42 #151880 run b151880-05ee08d09f5a-r1797256671.3: held: statement mo-194855 is flagged (content/open_review.json on main), no verdict yet
+14:14:56 #280859 run 49075800173.1: 169s  Tphases=pr=0 prquery=0 headfetchfail=32 refs=86 decide=86 bloblocal=86 lintrefapi=90 lintremote=98 lintprep=99 indexed=99 lint=99 orderstart=99 orderunknown=136 premerge=136 end=169exit 1 
+    slot clean: 56 files, 28 MB, 0 leftover lock/tmp
+    git merge (1): the pull request's head moved (refs/pull/280859/head: unread, checked 3c630a06b4d94144cb4e7f043834a1ae4d06866a)
+    Tphases=pr=0 prquery=0 headfetchfail=32 refs=86 decide=86 bloblocal=86 lintrefapi=90 lintremote=98 lintprep=99 indexed=99 lint=99 orderstart=99 orderunknown=136 premerge=136 end=169
+14:14:56 #280859 run 49075800173.1: worker failed before a decision, retained for retry
+14:15:01 #280862 run 49075554258.1: 112s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=74 decide=75 bloblocal=75 lintrefapi=78 lintremote=101 lintprep=102 indexed=102 lint=104 earlyonmain=104 premerge=104 end=112exit 0 already on main
+14:15:24 #280838 run 49075301448.1: 567s  Tphases=pr=0 prquery=0 headfetchfail=31 refs=47 decide=47 bloblocal=47 lintremote=265 lintprep=266 indexed=267 lint=267 orderstart=267 orderstop=567 end=567exit 1 
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=0 headfetchfail=31 refs=47 decide=47 bloblocal=47 lintremote=265 lintprep=266 indexed=267 lint=267 orderstart=267 orderstop=567 end=567
+14:15:24 #280838 run 49075301448.1: worker failed before a decision, retained for retry
